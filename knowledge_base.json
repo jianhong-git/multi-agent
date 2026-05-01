@@ -1,0 +1,212 @@
+{
+  "retirement_planning": {
+    "keywords": ["retirement", "retire", "401k", "ira", "pension", "roth", "social security", "nest egg"],
+    "content": "Retirement planning involves setting aside funds throughout your working years to ensure financial security in retirement. Key strategies include maximizing contributions to tax-advantaged accounts like 401(k) and IRA, diversifying investments based on time horizon, and planning for healthcare costs. The 4% rule suggests withdrawing 4% of your portfolio annually in retirement.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "70% bonds, 30% stocks",
+        "details": "Focus on capital preservation with bond-heavy portfolio. Maximize 401k contributions, prioritize Roth IRA conversions, consider annuities for guaranteed income stream."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "60% stocks, 40% bonds",
+        "details": "Balanced growth and stability. Maximize 401k match, contribute to Roth IRA, use target-date funds aligned with retirement year."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "85% stocks, 15% bonds",
+        "details": "Aggressive growth for long time horizon. Max out 401k and IRA, invest in diversified equity index funds, consider small-cap and international exposure."
+      }
+    ]
+  },
+  "tax_optimization": {
+    "keywords": ["tax", "taxes", "deduction", "credit", "irs", "filing", "write-off", "exemption", "bracket"],
+    "content": "Tax optimization involves legally minimizing your tax burden through strategic use of deductions, credits, and tax-advantaged accounts. Key strategies include tax-loss harvesting, contributing to pre-tax accounts, timing income and deductions, and understanding capital gains rates. Consulting a CPA is advisable for complex situations.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "Focus on tax-deferred accounts",
+        "details": "Maximize traditional IRA and 401k contributions for immediate deductions. Use I-bonds for tax-deferred savings. Maintain detailed records for itemized deductions."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "Balanced tax strategy",
+        "details": "Mix of traditional and Roth contributions. Utilize HSA as triple tax-advantaged account. Consider tax-loss harvesting in taxable accounts."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "Growth-oriented tax strategy",
+        "details": "Prioritize Roth accounts for tax-free growth. Harvest losses aggressively. Consider opportunity zone investments for capital gains deferral."
+      }
+    ]
+  },
+  "asset_allocation": {
+    "keywords": ["allocation", "diversification", "portfolio", "stocks", "bonds", "equities", "rebalance", "balance", "asset", "mix"],
+    "content": "Asset allocation is the process of dividing investments among different asset categories to optimize the risk-reward tradeoff. The right allocation depends on age, risk tolerance, time horizon, and financial goals. Regular rebalancing (annually or when allocations drift 5%+) helps maintain target exposure.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "70% bonds/fixed income, 20% stocks, 10% cash",
+        "details": "Conservative mix prioritizing capital preservation. Use short to medium-term bonds, TIPS for inflation protection, blue-chip dividend stocks, and 6-12 months cash reserves."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "60% stocks, 35% bonds, 5% alternatives",
+        "details": "Balanced growth portfolio. US and international equity mix, investment-grade bonds, small allocation to REITs or commodities for diversification."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "85% stocks, 10% alternatives, 5% bonds",
+        "details": "Aggressive growth allocation. Broad equity market exposure including growth stocks, international markets, emerging markets, and alternative investments."
+      }
+    ]
+  },
+  "emergency_fund": {
+    "keywords": ["emergency", "savings", "cushion", "reserve", "liquid", "cash", "safety net", "rainy day"],
+    "content": "An emergency fund is a liquid savings buffer covering 3-6 months of living expenses. It prevents taking on high-interest debt during unexpected events like job loss or medical emergencies. Keep it in high-yield savings accounts or money market accounts for accessibility while earning competitive interest.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "9-12 months of expenses",
+        "details": "Larger emergency fund for security. Keep in FDIC-insured high-yield savings accounts. Consider I-bonds for portion beyond 6 months. Prioritize this before other investments."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "6 months of expenses",
+        "details": "Standard 6-month emergency fund. Split between high-yield savings and money market funds. Once established, redirect savings to investment accounts."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "3-4 months of expenses",
+        "details": "Lean emergency fund to maximize investment capital. Keep in high-yield savings. Accept slightly higher risk in exchange for greater long-term growth potential."
+      }
+    ]
+  },
+  "home_buying": {
+    "keywords": ["house", "home", "mortgage", "real estate", "property", "down payment", "buying", "purchase", "housing"],
+    "content": "Home buying is typically the largest financial decision most people make. Key considerations include saving a 20% down payment to avoid PMI, maintaining a debt-to-income ratio below 43%, understanding total cost of ownership beyond mortgage payments, and timing purchases based on local market conditions.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "20%+ down payment, 15-year mortgage",
+        "details": "Conservative approach: save 20%+ down payment, choose 15-year fixed mortgage, keep PITI under 25% of gross income, maintain 6-month emergency fund after purchase."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "20% down payment, 30-year mortgage",
+        "details": "Standard approach: 20% down payment, 30-year fixed mortgage, PITI under 28% of gross income. Invest difference between 15 and 30-year payments."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "5-10% down payment, leverage equity",
+        "details": "Leverage strategy: 5-10% down with PMI, 30-year mortgage. Invest remaining capital in higher-return assets. Consider house hacking with rental income."
+      }
+    ]
+  },
+  "debt_management": {
+    "keywords": ["debt", "loan", "credit", "interest", "payment", "payoff", "student loan", "credit card", "mortgage", "liability"],
+    "content": "Debt management involves strategically paying off liabilities to minimize interest costs while maintaining financial flexibility. Two main strategies: Avalanche (highest interest first) saves the most money; Snowball (smallest balance first) provides psychological wins. High-interest debt above 7% should typically be prioritized over investing.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "Debt elimination priority",
+        "details": "Prioritize all debt elimination before investing beyond 401k match. Use avalanche method, consider debt consolidation for high-interest balances. Target debt-free by retirement."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "Balanced debt and investing",
+        "details": "Pay minimums on low-interest debt (<5%), aggressively pay high-interest debt (>7%). Maintain retirement contributions while paying off consumer debt."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "Strategic leverage",
+        "details": "Keep low-interest debt (<4%) and invest surplus in higher-yielding assets. Use debt strategically for asset acquisition. Maintain good credit score for access to leverage."
+      }
+    ]
+  },
+  "investment_vehicles": {
+    "keywords": ["investment", "etf", "mutual fund", "index fund", "stock", "bond", "reit", "brokerage", "securities", "invest"],
+    "content": "Investment vehicles range from simple savings accounts to complex derivatives. For most investors, low-cost index funds and ETFs provide broad market exposure with minimal fees. Key factors: expense ratios (aim below 0.20%), tax efficiency, liquidity, and alignment with risk tolerance. Vanguard, Fidelity, and Schwab offer excellent low-cost options.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "Bond index funds, dividend ETFs, CDs",
+        "details": "Focus on Vanguard Total Bond Market ETF (BND), dividend aristocrat ETFs, short-term CDs, and money market funds. Minimize volatility while preserving capital."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "Total market index, international ETFs, bond index",
+        "details": "Core holdings: VTI (US total market), VXUS (international), BND (bonds). Low expense ratios, automatic rebalancing, tax-efficient placement across accounts."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "Growth ETFs, sector funds, REITs, small-cap",
+        "details": "Aggressive growth: QQQ (tech/growth), VWO (emerging markets), VNQ (REITs), VBR (small-cap value). Higher volatility for greater long-term growth potential."
+      }
+    ]
+  },
+  "estate_planning": {
+    "keywords": ["estate", "will", "trust", "inheritance", "beneficiary", "power of attorney", "probate", "legacy", "heir"],
+    "content": "Estate planning ensures your assets are distributed according to your wishes and minimizes tax burden on heirs. Key documents include a will, durable power of attorney, healthcare directive, and potentially trusts. The federal estate tax exemption is approximately $13 million per individual (as of 2024). Beneficiary designations on accounts supersede wills.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "Comprehensive estate planning",
+        "details": "Create will, living trust, healthcare directive, and durable POA. Update beneficiary designations. Consider life insurance for estate liquidity. Consult estate attorney regularly."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "Essential estate documents",
+        "details": "Will, basic healthcare directive, POA. Review and update beneficiary designations. Consider revocable living trust to avoid probate. Adequate life insurance coverage."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "Growth-focused estate strategy",
+        "details": "Irrevocable trusts for estate tax minimization. Gift assets during lifetime to reduce estate. Consider GRATs, charitable remainder trusts for high-value portfolios."
+      }
+    ]
+  },
+  "private_banking": {
+    "keywords": ["private banking", "wealth management", "high net worth", "private equity", "hedge fund", "accredited investor", "family office"],
+    "content": "Private banking services cater to high-net-worth individuals, typically those with $1M+ in investable assets. Services include personalized investment management, tax planning, estate services, and access to exclusive investment opportunities like private equity and hedge funds. Fees are typically 1% AUM or higher.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "Capital preservation focus",
+        "details": "Private bank structured products, principal-protected notes, high-quality municipal bonds, family office services for comprehensive wealth management with conservative mandate."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "Balanced alternatives",
+        "details": "Access to lower-volatility hedge fund strategies (market neutral, arbitrage), private credit, infrastructure investments. Complement traditional portfolio with uncorrelated returns."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "Growth alternatives",
+        "details": "Private equity allocation (10-20%), venture capital exposure, direct investments in operating businesses. Longer lock-up periods in exchange for illiquidity premium."
+      }
+    ]
+  },
+  "alternative_investments": {
+    "keywords": ["alternative", "crypto", "cryptocurrency", "bitcoin", "gold", "commodities", "hedge fund", "private equity", "venture", "collectibles"],
+    "content": "Alternative investments include assets outside traditional stocks, bonds, and cash. They can provide diversification and potentially higher returns but often come with higher risk, illiquidity, and complexity. Examples include real estate, commodities, cryptocurrencies, private equity, and hedge funds. Typically limited to accredited investors for private alternatives.",
+    "recommendations": [
+      {
+        "risk_level": "low",
+        "allocation": "5% alternatives maximum",
+        "details": "Conservative: gold/silver (3-5% as inflation hedge), REITs through ETFs for real estate exposure. Avoid illiquid or speculative alternatives. Focus on liquidity."
+      },
+      {
+        "risk_level": "medium",
+        "allocation": "10-15% alternatives",
+        "details": "Moderate alternatives: REITs (5%), commodities ETF (3%), small crypto allocation (2%), possibly real estate crowdfunding. Maintains diversification without excessive risk."
+      },
+      {
+        "risk_level": "high",
+        "allocation": "20-30% alternatives",
+        "details": "Aggressive alternatives: meaningful crypto allocation, direct real estate investment, private equity if accredited investor, commodity futures, potentially venture capital investments."
+      }
+    ]
+  }
+}
